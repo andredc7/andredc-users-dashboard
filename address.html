@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Your Address</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/auth.js" defer></script>
+  <script src="assets/js/address.js" defer></script>
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="brand">andre<span>dc</span></div>
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="orders.html">Orders</a>
+      <a href="address.html" class="active">Address</a>
+      <a href="profile.html">Profile</a>
+      <a href="settings.html">Settings</a>
+      <a href="login.html" id="nav-login">Login</a>
+      <a href="#" id="nav-logout" style="display:none;">Logout</a>
+    </nav>
+    <div class="sidebar-foot">v1.0</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1>Your Address</h1>
+    </header>
+
+    <section class="card">
+      <form id="address-form">
+        <label>Shipping Address
+          <textarea id="addrText" rows="4" style="width:100%; padding:14px; border-radius:10px; border:1px solid #e2e8f0;"></textarea>
+        </label>
+
+        <button class="btn" type="submit">Save Address</button>
+        <p id="addrMsg" class="msg"></p>
+      </form>
+    </section>
+
+    <footer class="footer">© 2025 Andre D. Cahyana</footer>
+  </main>
+
+</body>
+</html>

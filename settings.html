@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>User Settings</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/settings.js" defer></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">andre<span>dc</span></div>
+    <nav>
+      <a href="index.html">Overview</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn ghost small" onclick="logoutUser()">Logout</button>
+    </div>
+  </aside>
+
+  <!-- ========================= -->
+  <!-- HANYA SATU MAIN SAJA -->
+  <!-- ========================= -->
+  <main class="main">
+
+    <header class="topbar">
+      <h1>Settings</h1>
+    </header>
+
+    <section class="grid grid-2">
+
+      <!-- LEFT SIDE -->
+      <div class="card form-card">
+        <h3>Profile Settings</h3>
+
+        <form id="userInfoForm">
+
+          <label>Full Name
+            <input type="text" id="settName" required>
+          </label>
+
+          <label>Email
+            <input type="email" id="settEmail" required>
+          </label>
+
+          <button class="btn" style="margin-top:10px">Update Info</button>
+        </form>
+
+        <p id="userInfoMsg" class="msg"></p>
+
+        <hr style="margin:20px 0; border:0; border-top:1px solid #eee;">
+        <h3>Update Password</h3>
+
+        <form id="userPassForm">
+          <label>Old Password
+            <input type="password" id="oldPass" required>
+          </label>
+
+          <label>New Password
+            <input type="password" id="newPass" required>
+          </label>
+
+          <button class="btn" style="margin-top:10px">Update Password</button>
+        </form>
+
+        <p id="userPassMsg" class="msg"></p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="card danger-card">
+        <h3>Delete Account</h3>
+        <p style="margin-bottom:20px; color:#555;">This action cannot be undone.</p>
+
+        <button class="btn danger" id="deleteAccount">Delete Account</button>
+        <p id="deleteMsg" class="msg"></p>
+      </div>
+
+    </section>
+
+    <footer class="footer">© 2025 — Andre D. Cahyana</footer>
+
+  </main>
+</body>
+</html>

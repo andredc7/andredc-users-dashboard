@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Profile — Andre User</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/auth.js" defer></script>
+  <script src="assets/js/profile.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">andre<span>dc</span></div>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="profile.html" class="active">Profile</a>
+      <a href="orders.html">Orders</a>
+      <a href="address.html">Address</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button id="logout-btn" class="btn ghost small">Logout</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><h1>Profile</h1></header>
+
+    <section class="card form-card">
+      <form id="profile-form">
+        <label>Name <input type="text" id="pName" required></label>
+        <label>Email <input type="email" id="pEmail" disabled></label>
+        <div style="margin-top:12px">
+          <button class="btn">Save Changes</button>
+        </div>
+      </form>
+      <p id="profile-msg" class="muted"></p>
+    </section>
+
+    <footer class="footer">© 2025 — Andre</footer>
+  </main>
+</body>
+</html>

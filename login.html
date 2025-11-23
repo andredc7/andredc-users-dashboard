@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>User Login — Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/auth.js" defer></script>
+</head>
+<body>
+  <main class="center-page">
+    <form id="loginForm" class="form-card">
+      <h2>User Login</h2>
+
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Password
+        <input type="password" name="password" required>
+      </label>
+
+      <button class="btn" type="submit">Login</button>
+
+      <div class="form-links">
+        <a href="register.html">Register</a>
+        <a href="forgot-password.html">Forgot password?</a>
+      </div>
+
+      <p id="loginMsg" class="msg"></p>
+    </form>
+  </main>
+</body>
+</html>

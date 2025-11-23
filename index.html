@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>User Dashboard — andre</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/seed.js" defer></script>
+<script src="assets/js/auth.js" defer></script>
+<script src="assets/js/dashboard.js" defer></script>
+
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="brand">andre<span>dc</span></div>
+    <nav>
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <a href="orders.html">Orders</a>
+      <a href="address.html">Address</a>
+      <a href="settings.html">Settings</a>
+      <a href="login.html" id="nav-login">Login</a>
+      <a href="#" id="nav-logout" style="display:none;">Logout</a>
+    </nav>
+    <div class="sidebar-foot">v1.0 User</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1 id="welcome">Welcome</h1>
+    </header>
+
+    <section class="grid grid-3">
+      <div class="card"><h3>Total Orders</h3><p id="card-orders">0</p></div>
+      <div class="card"><h3>Pending</h3><p id="card-pending">0</p></div>
+      <div class="card"><h3>Completed</h3><p id="card-completed">0</p></div>
+    </section>
+
+    <footer class="footer">© 2025 — User Dashboard by Andre</footer>
+  </main>
+
+</body>
+</html>
